@@ -12,11 +12,7 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=elbertloza84&background=021024&ring=5483B3&fire=C1E8FF&currStreakNum=C1E8FF&currStreakLabel=C1E8FF&sideNums=C1E8FF&sideLabels=C1E8FF&dates=7DA0CA&stroke=052659&hide_border=true&border_radius=8" alt="Contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/elbertloza84/elbertloza84/output/github-snake-dark.svg?v=1" alt="Contribution snake" />
-</p>
-
-![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=2)
+![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=3)
 
 ![Contact](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/contact.svg?v=1)
 
