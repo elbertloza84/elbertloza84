@@ -4,7 +4,7 @@
 
 ![About Me](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/about.svg?v=1)
 
-![Tech Stack](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/stack.svg?v=1)
+![Tech Stack](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/stack.svg?v=2)
 
 ![GitHub Activity](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/activity.svg?v=1)
 
@@ -14,12 +14,7 @@
 
 ![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=3)
 
-![Contact](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/contact.svg?v=1)
-
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-052659?style=for-the-badge&logo=linkedin&logoColor=C1E8FF" alt="LinkedIn" /></a>
-  <a href="mailto:elbertloza84@gmail.com"><img src="https://img.shields.io/badge/Gmail-5483B3?style=for-the-badge&logo=gmail&logoColor=C1E8FF" alt="Gmail" /></a>
-  <a href="https://github.com/elbertloza84"><img src="https://img.shields.io/badge/GitHub-021024?style=for-the-badge&logo=github&logoColor=C1E8FF" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=elbertloza84&color=052659&style=for-the-badge&label=VISITORS" alt="Visitors" />
 </p>
 
