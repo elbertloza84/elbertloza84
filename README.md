@@ -14,8 +14,4 @@
 
 ![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=3)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=elbertloza84&color=052659&style=for-the-badge&label=VISITORS" alt="Visitors" />
-</p>
-
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:021024,50:052659,100:5483B3&height=120&section=footer&reversal=true)
