@@ -8,8 +8,6 @@
 
 ![GitHub Activity](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/activity.svg?v=1)
 
-![3D contribution graph](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/profile-3d-contrib/profile-customize.svg?v=1)
-
 ![Contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=elbertloza84&background=021024&ring=5483B3&fire=C1E8FF&currStreakNum=C1E8FF&currStreakLabel=C1E8FF&sideNums=C1E8FF&sideLabels=C1E8FF&dates=7DA0CA&stroke=052659&hide_border=true&border_radius=8)
 
 ![Contribution snake](https://raw.githubusercontent.com/elbertloza84/elbertloza84/output/github-snake-dark.svg?v=1)
