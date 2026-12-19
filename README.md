@@ -43,7 +43,7 @@
 ![GitHub Stats](https://ghstats.dev/api/card?username=elbertloza84&theme=ocean&show_icons=true&hide_border=true&border_radius=8)
 ![Top Languages](https://ghstats.dev/api/languages?username=elbertloza84&theme=ocean&layout=donut&hide_border=true&border_radius=8)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=elbertloza84&background=021024&ring=5483B3&fire=C1E8FF&currStreakLabel=C1E8FF&sideLabels=C1E8FF&dates=7DA0CA&stroke=052659&hide_border=true&border_radius=8)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=elbertloza84&background=021024&ring=5483B3&fire=C1E8FF&currStreakNum=C1E8FF&currStreakLabel=C1E8FF&sideNums=C1E8FF&sideLabels=C1E8FF&dates=7DA0CA&stroke=052659&hide_border=true&border_radius=8)
 
 ![Snake](https://raw.githubusercontent.com/elbertloza84/elbertloza84/output/github-snake-dark.svg)
 
@@ -60,7 +60,7 @@
 ![Contact](https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=26&duration=1500&pause=100000&color=5483B3&repeat=false&width=500&height=45&lines=Contact)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-052659?style=for-the-badge&logo=linkedin&logoColor=C1E8FF)](#)
-[![Gmail](https://img.shields.io/badge/Gmail-5483B3?style=for-the-badge&logo=gmail&logoColor=C1E8FF)](#)
+[![Gmail](https://img.shields.io/badge/Gmail-5483B3?style=for-the-badge&logo=gmail&logoColor=C1E8FF)](mailto:elbertloza84@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-021024?style=for-the-badge&logo=github&logoColor=C1E8FF)](https://github.com/elbertloza84)
 ![Visitors](https://komarev.com/ghpvc/?username=elbertloza84&color=052659&style=for-the-badge&label=VISITORS)
 
