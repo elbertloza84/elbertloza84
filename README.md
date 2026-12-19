@@ -38,10 +38,7 @@
 
 ![GitHub Activity](https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=26&duration=1500&pause=100000&color=5483B3&repeat=false&width=500&height=45&lines=GitHub+Activity)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=elbertloza84&bg_color=021024&color=C1E8FF&line=5483B3&point=C1E8FF&area=true&area_color=052659&hide_border=true&radius=8)
-
-![GitHub Stats](https://ghstats.dev/api/card?username=elbertloza84&theme=ocean&show_icons=true&hide_border=true&border_radius=8)
-![Top Languages](https://ghstats.dev/api/languages?username=elbertloza84&theme=ocean&layout=donut&hide_border=true&border_radius=8)
+![3D Contributions](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/profile-3d-contrib/profile-customize.svg)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=elbertloza84&background=021024&ring=5483B3&fire=C1E8FF&currStreakNum=C1E8FF&currStreakLabel=C1E8FF&sideNums=C1E8FF&sideLabels=C1E8FF&dates=7DA0CA&stroke=052659&hide_border=true&border_radius=8)
 
@@ -49,11 +46,7 @@
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=0:021024,50:052659,100:5483B3&height=4&section=header)
 
-![Achievements](https://readme-typing-svg.demolab.com/?font=Poppins&weight=600&size=26&duration=1500&pause=100000&color=5483B3&repeat=false&width=500&height=45&lines=Achievements)
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=elbertloza84&theme=algolia&no-frame=true&no-bg=true&row=1&column=6&margin-w=12)
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&quote=If%20you%20can%20imagine%20it%2C%20you%20can%20program%20it.&author=Alejandro%20Taboada&backgroundColor=021024&quoteColor=C1E8FF&authorColor=7DA0CA&symbolColor=5483B3)
+![Quote](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=3000&pause=100000&color=7DA0CA&center=true&vCenter=true&repeat=false&multiline=true&width=700&height=90&lines=%22If+you+can+imagine+it%2C+you+can+program+it.%22;-+Alejandro+Taboada)
 
 ![divider](https://capsule-render.vercel.app/api?type=rect&color=0:021024,50:052659,100:5483B3&height=4&section=header)
 
