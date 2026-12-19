@@ -1,6 +1,6 @@
 ![Elbert Loza, Full-Stack Developer](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/banner.svg?v=1)
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1000&color=7DA0CA&center=true&vCenter=true&width=700&lines=Backend+with+.NET%2C+Java+and+Python;Frontend+with+React+%2B+TypeScript;APIs%2C+dashboards+and+automation)
+![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1000&color=7DA0CA&center=true&vCenter=true&width=1200&height=50&lines=Backend+with+.NET%2C+Java+and+Python;Frontend+with+React+%2B+TypeScript;APIs%2C+dashboards+and+automation)
 
 ![About Me](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/about.svg?v=1)
 
@@ -12,7 +12,7 @@
 
 ![Contribution snake](https://raw.githubusercontent.com/elbertloza84/elbertloza84/output/github-snake-dark.svg?v=1)
 
-![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=1)
+![Quote](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/quote.svg?v=2)
 
 ![Contact](https://raw.githubusercontent.com/elbertloza84/elbertloza84/main/contact.svg?v=1)
 
